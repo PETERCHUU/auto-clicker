@@ -1,0 +1,1 @@
+just to create a simple auto key clicker to do the job for myself, no need to worry on virus
